@@ -1,0 +1,10 @@
+{
+	"interactions": 
+	{
+		"melted_crayons": 
+		{
+			"text": ["I think these used to be crayons", "Not very nice to make a mess like this", "I mean, someone's gotta clean it up"], 
+			"score": -10
+		}
+	}
+}

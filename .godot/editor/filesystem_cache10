@@ -1,6 +1,20 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1797545898
+::res://::1798037005
 icon.svg::CompressedTexture2D::2116802698032606002::1797545786::1797545900::1::::<><><>0<>0<>fa35062098811363bd89457ff3042a12<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
-player.tscn::PackedScene::5231742918795028794::1797545786::0::1::::<><><>0<>0<><>::
+krampus.gd::GDScript::7537341890045966654::1797546057::0::1::::<>CharacterBody3D<><>0<>0<><>::
+player.tscn::PackedScene::5231742918795028794::1797546084::0::1::::<><><>0<>0<><>::uid://dfne6jgjc1nsw::::res://krampus.gd
 README.md::TextFile::-1::1797545786::0::1::::<><><>0<>0<><>::
+title_screen.tscn::PackedScene::125349603313553069::1797546025::0::1::::<><><>0<>0<><>::
+::res://assets/::1798036571
+atrium_corner.glb::PackedScene::6807978319128423316::1798036207::1798037013::1::::<><><>0<>0<>230536ef1f50c292266edc9c0e559d8b<>res://.godot/imported/atrium_corner.glb-26abe103bed60e48cf494c460059ca6c.scn::
+atrium_floor.glb::PackedScene::6377094362550851224::1798036210::1798037013::1::::<><><>0<>0<>a9625d6268a010218576ab088e183279<>res://.godot/imported/atrium_floor.glb-af271f91942fa791db1413333e0e44d9.scn::
+castle_wall.tres::StandardMaterial3D::-1::1798036246::0::1::::<><><>0<>0<><>::res://assets/castle_wall_albedo.png<>res://assets/castle_wall_normal.png
+doorway_arch.glb::PackedScene::4188573924718273029::1798036222::1798037013::1::::<><><>0<>0<>2d79bbda41a13bbbcfaf7df12c2ba3e0<>res://.godot/imported/doorway_arch.glb-5a28604087361cc407cbe60f32579331.scn::
+door_L.glb::PackedScene::1006042188335564017::1798036213::1798037015::1::::<><><>0<>0<>4f4d13056c475dac4c5222ad79c34aee<>res://.godot/imported/door_L.glb-5240da43642a7107fdf751827026e1be.scn::
+door_R.glb::PackedScene::5554805753493973140::1798036216::1798037015::1::::<><><>0<>0<>72dbc5550622e1b9b943bd8bd9223960<>res://.godot/imported/door_R.glb-16af0b3c02e02b7c4c3dfcd459bde3cc.scn::
+spiral_stairs.glb::PackedScene::3438594175268547079::1798036225::1798037016::1::::<><><>0<>0<>0047b9ac9839cd773178263c2bdc515a<>res://.godot/imported/spiral_stairs.glb-e48f58194234674b10a92055ff8c04bf.scn::
+staircase_inner_column.glb::PackedScene::426728251425461649::1798036230::1798037016::1::::<><><>0<>0<>8d6532427abc9de1a2e2897588baee9a<>res://.godot/imported/staircase_inner_column.glb-a07b4ae91dd860624b1488428388dc2a.scn::
+staircase_outer.glb::PackedScene::627916173711324402::1798036232::1798037016::1::::<><><>0<>0<>2da6a7c83f133ca3617539d8dbff522d<>res://.godot/imported/staircase_outer.glb-ab97fa206a4ee844e88a4cb16ff176cb.scn::
+::res://data/::1798035496
+interaction_data.json::JSON::-1::1798036090::0::1::::<><><>0<>0<><>::
 ::res://Design docs/::1797545786
