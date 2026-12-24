@@ -1,4 +1,6 @@
-extends Node
+extends Node 
+
+var default_score = 0
 
 func load_data(filePath : String):
 	if not FileAccess.file_exists(filePath):

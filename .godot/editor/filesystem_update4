@@ -1,2 +1,4 @@
 res://title_screen.tscn
 res://global.gd
+res://player.tscn
+res://data/interaction_data.json
