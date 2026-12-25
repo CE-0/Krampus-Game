@@ -1,4 +1,6 @@
-res://title_screen.tscn
-res://global.gd
 res://player.tscn
-res://data/interaction_data.json
+res://global.gd
+res://title_screen.tscn
+res://game.tscn
+res://default_bus_layout.tres
+res://settings_menu.tscn

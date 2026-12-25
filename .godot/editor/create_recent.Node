@@ -1,1 +1,7 @@
+StaticBody3D
+Camera3D
+Label
+HSlider
+VBoxContainer
+Button
 RayCast3D

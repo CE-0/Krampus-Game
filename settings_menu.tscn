@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dh3kjhowi412y"]
+
+[node name="settings menu" type="Control" unique_id=702151795]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="music volume" type="HSlider" parent="." unique_id=11089824]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 16.0
+
+[node name="sfx volume" type="HSlider" parent="." unique_id=17208573]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 16.0

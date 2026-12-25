@@ -14,9 +14,14 @@ config/name="Krampus Game"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
 
+[audio]
+
+buses/default_bus_layout="uid://c6hcnwo0obnib"
+
 [autoload]
 
 Global="*uid://bfo0bt3c3fa1r"
+Sfx="*uid://cg58pmjoia23e"
 
 [display]
 

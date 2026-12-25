@@ -1,6 +1,8 @@
 extends Node 
 
-var default_score = 0
+var default_score = 0 
+
+var naughty_points : Dictionary
 
 func load_data(filePath : String):
 	if not FileAccess.file_exists(filePath):
@@ -13,7 +15,13 @@ func load_data(filePath : String):
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	var interaction_data = load_data("res://data/interaction_data.json")
+	var interaction_data = load_data("res://data/interaction_data.json") 
+	naughty_points = {
+		"Gruntle": default_score, 
+		"Charwick": default_score, 
+		"Skeel": default_score, 
+		"Glow": default_score
+	}
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
