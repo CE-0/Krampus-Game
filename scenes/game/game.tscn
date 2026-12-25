@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://bqrt2ikbdfwih"]
 
-[ext_resource type="PackedScene" uid="uid://cgskbn8ldckm1" path="res://krampus.tscn" id="1_80nbo"]
+[ext_resource type="PackedScene" uid="uid://cgskbn8ldckm1" path="res://scenes/components/krampus.tscn" id="1_sul5r"]
 
 [node name="game" type="Node3D" unique_id=271518148]
 
-[node name="Krampus" parent="." unique_id=732424249 instance=ExtResource("1_80nbo")]
+[node name="Krampus" parent="." unique_id=732424249 instance=ExtResource("1_sul5r")]
 
 [node name="interact prompt" type="Label" parent="." unique_id=46737895]
 visible = false

@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://cgskbn8ldckm1"]
 
-[ext_resource type="Script" uid="uid://dfne6jgjc1nsw" path="res://krampus.gd" id="1_4flbx"]
+[ext_resource type="Script" uid="uid://dfne6jgjc1nsw" path="res://scripts/krampus.gd" id="1_wokmh"]
 
 [node name="Krampus" type="CharacterBody3D" unique_id=732424249]
-script = ExtResource("1_4flbx")
+script = ExtResource("1_wokmh")
 
 [node name="RayCast3D" type="RayCast3D" parent="." unique_id=1709069800]
