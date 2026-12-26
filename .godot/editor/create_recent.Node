@@ -1,6 +1,7 @@
+Node3D
+Label
 StaticBody3D
 Camera3D
-Label
 HSlider
 VBoxContainer
 Button

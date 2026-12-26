@@ -1,12 +1,12 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1798159650
+::res://::1798232138
 default_bus_layout.tres::AudioBusLayout::6963291992045534925::1798142960::0::1::::<><><>0<>0<><>::
 global.gd::GDScript::2767786942379828397::1798135930::0::1::::<>Node<><>0<>0<><>::
 icon.svg::CompressedTexture2D::2116802698032606002::1797545786::1797545900::1::::<><><>0<>0<>fa35062098811363bd89457ff3042a12<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 README.md::TextFile::-1::1797545786::0::1::::<><><>0<>0<><>::
 sfx.tscn::PackedScene::5257936854336316712::1798143104::0::1::::<><><>0<>0<><>::
-title_screen.gd::GDScript::9203331974816609300::1798159640::0::1::::<>Control<><>0<>0<><>::
-title_screen.tscn::PackedScene::125349603313553069::1798136784::0::1::::<><><>0<>0<><>::
+title_screen.gd::GDScript::9203331974816609300::1798159862::0::1::::<>Control<><>0<>0<><>::
+title_screen.tscn::PackedScene::125349603313553069::1798160550::0::1::::<><><>0<>0<><>::uid://d4efsefdhxrpk::::res://title_screen.gd
 ::res://assets/::1798159226
 atrium_corner.glb::PackedScene::6807978319128423316::1798077191::1798077683::1::::<><><>0<>0<>230536ef1f50c292266edc9c0e559d8b<>res://.godot/imported/atrium_corner.glb-26abe103bed60e48cf494c460059ca6c.scn::uid://bwptybtxjrgnd::::res://assets/atrium_corner_castle_wall_albedo.png<>uid://ctokchcwghn8o::::res://assets/atrium_corner_castle_wall_normal.png
 atrium_corner_castle_wall_albedo.png::CompressedTexture2D::3962737474889341837::1798077681::1798077708::1::::<><><>0<>0<>f332b8ab339c68279d7905b28b999c98<>res://.godot/imported/atrium_corner_castle_wall_albedo.png-ee6bc42589b2b025c023497397f0d924.s3tc.ctex::
@@ -41,11 +41,14 @@ toy_box_lid.glb::PackedScene::7832205134113933061::1798156133::1798159224::1::::
 ::res://data/::1798077595
 interaction_data.json::JSON::-1::1798077595::0::1::::<><><>0<>0<><>::
 ::res://Design docs/::1797545786
-::res://scenes/::1798159650
-::res://scenes/components/::0
-krampus.tscn::PackedScene::5231742918795028794::1798159640::0::1::::<><><>0<>0<><>::uid://dfne6jgjc1nsw::::res://scripts/krampus.gd
-::res://scenes/game/::1798159650
-game.tscn::PackedScene::3545738878703142375::1798159650::0::1::::<><><>0<>0<><>::uid://cgskbn8ldckm1::::res://scenes/krampus.tscn
-settings_menu.tscn::PackedScene::7709010166034165950::1798143084::0::1::::<><><>0<>0<><>::
-::res://scripts/::1798159640
+::res://scenes/::1798159664
+::res://scenes/components/::1798161632
+krampus.tscn::PackedScene::5231742918795028794::1798161632::0::1::::<><><>0<>0<><>::uid://dfne6jgjc1nsw::::res://scripts/krampus.gd
+::res://scenes/game/::1798163489
+game.tscn::PackedScene::3545738878703142375::1798159664::0::1::::<><><>0<>0<><>::uid://cgskbn8ldckm1::::res://scenes/components/krampus.tscn
+settings_menu.tscn::PackedScene::7709010166034165950::1798163489::0::1::::<><><>0<>0<><>::
+::res://scripts/::1798160476
 krampus.gd::GDScript::7537341890045966654::1797546057::0::1::::<>CharacterBody3D<><>0<>0<><>::
+::res://scripts/classes/::1798160550
+State.gd::GDScript::2991251703846951202::1798160499::0::1::::State<>Node<><>0<>0<><>::
+StateMachine.gd::GDScript::6621108565617563094::1798160550::0::1::::StateMachine<>Node<><>0<>0<><>::

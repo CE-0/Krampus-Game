@@ -2,8 +2,12 @@ extends CharacterBody3D
 
 
 const SPEED = 5.0
-const JUMP_VELOCITY = 4.5
+const JUMP_VELOCITY = 4.5 
 
+func interact(obj):
+	if(obj.interactable):
+		get_node("../text box").text = Global.interaction_data["interactions"][obj.name]["text"][0]
+	pass
 
 func _physics_process(delta: float) -> void:
 	# Add the gravity.

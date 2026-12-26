@@ -1,9 +1,5 @@
-res://game.tscn
-res://krampus.tscn
-res://title_screen.gd
 res://scenes/game/game.tscn
-res://scenes/components/krampus.tscn
-res://title_screen.tscn
-res://scripts/classes/State.gd
-res://scripts/classes/StateMachine.gd
+res://scripts/krampus.gd
 res://scenes/game/settings_menu.tscn
+res://global.gd
+res://scripts/classes/InteractableObject.gd

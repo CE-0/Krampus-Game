@@ -1,6 +1,15 @@
 [gd_scene format=3 uid="uid://bqrt2ikbdfwih"]
 
+[ext_resource type="PackedScene" uid="uid://cw4d2vgm6qkd1" path="res://assets/atrium_floor.glb" id="1_7h61r"]
 [ext_resource type="PackedScene" uid="uid://cgskbn8ldckm1" path="res://scenes/components/krampus.tscn" id="1_sul5r"]
+[ext_resource type="PackedScene" uid="uid://c383n47f2yrq7" path="res://assets/atrium_corner.glb" id="3_0sr1o"]
+[ext_resource type="PackedScene" uid="uid://gcyffwpg6k22" path="res://assets/staircase_inner_column.glb" id="3_4j704"]
+[ext_resource type="PackedScene" uid="uid://bo8xe5djepaot" path="res://assets/spiral_stairs.glb" id="4_kp23o"]
+[ext_resource type="PackedScene" uid="uid://i7fxm6b4etru" path="res://assets/staircase_outer.glb" id="6_5jirj"]
+[ext_resource type="PackedScene" uid="uid://ollmrii6wa30" path="res://assets/door_L.glb" id="7_vaxfo"]
+[ext_resource type="PackedScene" uid="uid://cle13sdvriqe3" path="res://assets/door_R.glb" id="8_ftsea"]
+[ext_resource type="PackedScene" uid="uid://b0w8g24wxf15j" path="res://assets/doorway_arch.glb" id="9_otnwt"]
+[ext_resource type="PackedScene" uid="uid://dcd3tpaaklf43" path="res://assets/door.glb" id="10_3xj4h"]
 
 [node name="game" type="Node3D" unique_id=271518148]
 
@@ -15,3 +24,27 @@ text = "X: INTERACT"
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1606214792]
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1847066861]
+
+[node name="text box" type="Label" parent="." unique_id=1523408474]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="castle" type="Node3D" parent="." unique_id=1270505251]
+
+[node name="atrium_floor2" parent="castle" unique_id=1933792091 instance=ExtResource("1_7h61r")]
+
+[node name="staircase_inner_column2" parent="castle" unique_id=87602589 instance=ExtResource("3_4j704")]
+
+[node name="spiral_stairs2" parent="castle" unique_id=361265961 instance=ExtResource("4_kp23o")]
+
+[node name="atrium_corner2" parent="castle" unique_id=6285598 instance=ExtResource("3_0sr1o")]
+
+[node name="staircase_outer2" parent="castle" unique_id=1371935234 instance=ExtResource("6_5jirj")]
+
+[node name="door_L" parent="castle" unique_id=2111563591 instance=ExtResource("7_vaxfo")]
+
+[node name="door_R" parent="castle" unique_id=829830363 instance=ExtResource("8_ftsea")]
+
+[node name="doorway_arch2" parent="castle" unique_id=49628182 instance=ExtResource("9_otnwt")]
+
+[node name="door" parent="castle" unique_id=951573238 instance=ExtResource("10_3xj4h")]
