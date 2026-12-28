@@ -10,20 +10,19 @@
 [ext_resource type="PackedScene" uid="uid://cle13sdvriqe3" path="res://assets/door_R.glb" id="8_ftsea"]
 [ext_resource type="PackedScene" uid="uid://b0w8g24wxf15j" path="res://assets/doorway_arch.glb" id="9_otnwt"]
 [ext_resource type="PackedScene" uid="uid://dcd3tpaaklf43" path="res://assets/door.glb" id="10_3xj4h"]
+[ext_resource type="PackedScene" uid="uid://y16kd65mh4pr" path="res://assets/toy_box_base.glb" id="11_5jirj"]
+[ext_resource type="PackedScene" uid="uid://djt8jlbqws54d" path="res://assets/toy_box_lid.glb" id="12_vaxfo"]
 
 [node name="game" type="Node3D" unique_id=271518148]
 
 [node name="Krampus" parent="." unique_id=732424249 instance=ExtResource("1_sul5r")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2, 2)
 
 [node name="interact prompt" type="Label" parent="." unique_id=46737895]
 visible = false
 offset_right = 40.0
 offset_bottom = 23.0
 text = "X: INTERACT"
-
-[node name="Camera3D" type="Camera3D" parent="." unique_id=1606214792]
-
-[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1847066861]
 
 [node name="text box" type="Label" parent="." unique_id=1523408474]
 offset_right = 40.0
@@ -32,6 +31,9 @@ offset_bottom = 23.0
 [node name="castle" type="Node3D" parent="." unique_id=1270505251]
 
 [node name="atrium_floor2" parent="castle" unique_id=1933792091 instance=ExtResource("1_7h61r")]
+
+[node name="atrium_floor3" parent="castle" unique_id=934860167 instance=ExtResource("1_7h61r")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2, 0)
 
 [node name="staircase_inner_column2" parent="castle" unique_id=87602589 instance=ExtResource("3_4j704")]
 
@@ -48,3 +50,26 @@ offset_bottom = 23.0
 [node name="doorway_arch2" parent="castle" unique_id=49628182 instance=ExtResource("9_otnwt")]
 
 [node name="door" parent="castle" unique_id=951573238 instance=ExtResource("10_3xj4h")]
+
+[node name="Gruntle\'s Room" type="Area3D" parent="castle" unique_id=488012688]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 5)
+
+[node name="toy_box_base2" parent="castle/Gruntle\'s Room" unique_id=2102660910 instance=ExtResource("11_5jirj")]
+
+[node name="toy_box_lid2" parent="castle/Gruntle\'s Room" unique_id=2086459265 instance=ExtResource("12_vaxfo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+
+[node name="Charwick\'s Room" type="Area3D" parent="castle" unique_id=1559955434]
+
+[node name="Skeel\'s Room" type="Area3D" parent="castle" unique_id=997578305]
+
+[node name="Glow\'s Room" type="Area3D" parent="castle" unique_id=825865392]
+
+[node name="atrium_corner3" parent="castle" unique_id=1771517548 instance=ExtResource("3_0sr1o")]
+transform = Transform3D(0.010165658, 0, -0.99994844, 0, 1, 0, 0.99994844, 0, 0.010165658, 0, 0, 0)
+
+[node name="atrium_corner4" parent="castle" unique_id=1019885327 instance=ExtResource("3_0sr1o")]
+transform = Transform3D(-0.9927157, 0, -0.12048134, 0, 1, 0, 0.12048134, 0, -0.9927157, 0, 0, 0)
+
+[node name="atrium_corner5" parent="castle" unique_id=2063930133 instance=ExtResource("3_0sr1o")]
+transform = Transform3D(0.039534733, 0, 0.99921834, 0, 1, 0, -0.99921834, 0, 0.039534733, 0, 0, 0)

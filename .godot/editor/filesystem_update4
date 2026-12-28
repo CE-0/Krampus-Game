@@ -1,5 +1,5 @@
 res://scenes/game/game.tscn
-res://scripts/krampus.gd
-res://scenes/game/settings_menu.tscn
+res://room.gd
+res://scenes/components/room.tscn
+res://data/room_music.json
 res://global.gd
-res://scripts/classes/InteractableObject.gd

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cthigpijg2bs"
+path="res://.godot/imported/skeel normal extended.mp3-f10437c356ae37e651bed05a3ba81449.mp3str"
+
+[deps]
+
+source_file="res://assets/music/skeel normal extended.mp3"
+dest_files=["res://.godot/imported/skeel normal extended.mp3-f10437c356ae37e651bed05a3ba81449.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -4,6 +4,8 @@ extends CharacterBody3D
 const SPEED = 5.0
 const JUMP_VELOCITY = 4.5 
 
+@onready var head = $Head
+
 func interact(obj):
 	if(obj.interactable):
 		get_node("../text box").text = Global.interaction_data["interactions"][obj.name]["text"][0]

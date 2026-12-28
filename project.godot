@@ -10,7 +10,8 @@ config_version=5
 
 [application]
 
-config/name="Krampus Game"
+config/name="Night of Krampus"
+run/main_scene="uid://b1yqwbkvejp2"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
 

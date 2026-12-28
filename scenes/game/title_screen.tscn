@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b1yqwbkvejp2"]
 
-[ext_resource type="Script" uid="uid://d4efsefdhxrpk" path="res://title_screen.gd" id="1_v6p8y"]
+[ext_resource type="Script" uid="uid://d4efsefdhxrpk" path="res://title_screen.gd" id="1_amlxd"]
 
 [node name="title screen" type="Control" unique_id=1054066404]
 layout_mode = 3
@@ -9,12 +9,19 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_v6p8y")
+script = ExtResource("1_amlxd")
+
+[node name="Label" type="Label" parent="." unique_id=1630997289]
+layout_mode = 0
+offset_right = 136.0
+offset_bottom = 23.0
+text = "Night of Krampus"
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1099312664]
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_top = 35.0
+offset_right = 82.0
+offset_bottom = 101.0
 
 [node name="start button" type="Button" parent="VBoxContainer" unique_id=785341544]
 layout_mode = 2
@@ -23,6 +30,13 @@ text = "START"
 [node name="settings button" type="Button" parent="VBoxContainer" unique_id=939402628]
 layout_mode = 2
 text = "SETTINGS"
+
+[node name="Label2" type="Label" parent="." unique_id=2065222789]
+layout_mode = 0
+offset_top = 145.0
+offset_right = 259.0
+offset_bottom = 168.0
+text = "Art: eeliigaa, Programming: CE-0, Music: falcon"
 
 [connection signal="pressed" from="VBoxContainer/start button" to="." method="to_game"]
 [connection signal="pressed" from="VBoxContainer/settings button" to="." method="to_settings"]

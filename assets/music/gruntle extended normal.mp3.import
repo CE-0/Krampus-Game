@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://btpv5g3nva2np"
+path="res://.godot/imported/gruntle extended normal.mp3-ed447525d30ceb5adfc64d7fe7bf4553.mp3str"
+
+[deps]
+
+source_file="res://assets/music/gruntle extended normal.mp3"
+dest_files=["res://.godot/imported/gruntle extended normal.mp3-ed447525d30ceb5adfc64d7fe7bf4553.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
