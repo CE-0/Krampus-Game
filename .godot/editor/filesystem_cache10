@@ -1,45 +1,57 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1798426837
+::res://::1798676072
 default_bus_layout.tres::AudioBusLayout::6963291992045534925::1798142960::0::1::::<><><>0<>0<><>::
-global.gd::GDScript::2767786942379828397::1798235608::0::1::::<>Node<><>0<>0<><>::
+global.gd::GDScript::2767786942379828397::1798428676::0::1::::<>Node<><>0<>0<><>::
 icon.svg::CompressedTexture2D::2116802698032606002::1797545786::1797545900::1::::<><><>0<>0<>fa35062098811363bd89457ff3042a12<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+InteractableObject.tscn::PackedScene::8403840066445707351::1798676072::0::1::::<><><>0<>0<><>::uid://bsert3gudl364::::res://scripts/classes/InteractableObject.gd
 README.md::TextFile::-1::1797545786::0::1::::<><><>0<>0<><>::
-sfx.tscn::PackedScene::5257936854336316712::1798143104::0::1::::<><><>0<>0<><>::
-title_screen.gd::GDScript::9203331974816609300::1798159862::0::1::::<>Control<><>0<>0<><>::
-::res://assets/::1798422248
-atrium_corner.glb::PackedScene::6807978319128423316::1798077191::1798077683::1::::<><><>0<>0<>230536ef1f50c292266edc9c0e559d8b<>res://.godot/imported/atrium_corner.glb-26abe103bed60e48cf494c460059ca6c.scn::uid://bwptybtxjrgnd::::res://assets/atrium_corner_castle_wall_albedo.png<>uid://ctokchcwghn8o::::res://assets/atrium_corner_castle_wall_normal.png
+::res://assets/::1798678147
+atrium_corner.glb::PackedScene::6807978319128423316::1798077191::1798502902::1::::<><><>0<>0<>5bd5e16fdb6b29a14f72c8f524996582<>res://.godot/imported/atrium_corner.glb-26abe103bed60e48cf494c460059ca6c.scn::uid://bwptybtxjrgnd::::res://assets/atrium_corner_castle_wall_albedo.png<>uid://ctokchcwghn8o::::res://assets/atrium_corner_castle_wall_normal.png
 atrium_corner_castle_wall_albedo.png::CompressedTexture2D::3962737474889341837::1798077681::1798077708::1::::<><><>0<>0<>f332b8ab339c68279d7905b28b999c98<>res://.godot/imported/atrium_corner_castle_wall_albedo.png-ee6bc42589b2b025c023497397f0d924.s3tc.ctex::
 atrium_corner_castle_wall_normal.png::CompressedTexture2D::6135941798342077180::1798077679::1798077708::1::::<><><>0<>0<>48c59c45a1130b60c58ba4f6b6e3cfa2<>res://.godot/imported/atrium_corner_castle_wall_normal.png-12ea46bbfa8095309518688e0a3600a4.s3tc.ctex::
 atrium_floor.glb::PackedScene::6377094362550851224::1798077193::1798405778::1::::<><><>0<>0<>2f1152582555a926a4a28051fdc51405<>res://.godot/imported/atrium_floor.glb-af271f91942fa791db1413333e0e44d9.scn::uid://bq0h6ybnvwmpw::::res://assets/atrium_floor_castle_wall_albedo.png<>uid://dgtv88nrnodag::::res://assets/atrium_floor_castle_wall_normal.png
 atrium_floor_castle_wall_albedo.png::CompressedTexture2D::3561533267038341156::1798077685::1798077706::1::::<><><>0<>0<>73c987faff9244b932542cfa3a6658f7<>res://.godot/imported/atrium_floor_castle_wall_albedo.png-8f5e0702772bd17e66f71a555f10691f.s3tc.ctex::
 atrium_floor_castle_wall_normal.png::CompressedTexture2D::7620954032424930994::1798077683::1798077708::1::::<><><>0<>0<>3d0e9694f74711780cc67f297ece758a<>res://.godot/imported/atrium_floor_castle_wall_normal.png-6d1f59bd3c06f0553530b0182adbe0de.s3tc.ctex::
 castle_wall.tres::StandardMaterial3D::-1::1798241457::0::1::::<><><>0<>0<><>::res://assets/castle_wall_albedo.png<>res://assets/castle_wall_normal.png
+castle_wall_albedo.png::CompressedTexture2D::4535760570239695159::1798669081::1798669309::1::::<><><>0<>0<>bbf5bc072da59ed01f0c4e1718c184fa<>res://.godot/imported/castle_wall_albedo.png-2bc5232b97bf5d07315a48b23455e693.s3tc.ctex::
+castle_wall_normal.png::CompressedTexture2D::8354552119191183044::1798669080::1798669309::1::::<><><>0<>0<>5cc12475422f24873c1a765debcb5bc0<>res://.godot/imported/castle_wall_normal.png-64d4f4f3414dbad1bbc366c0d17b294c.s3tc.ctex::
 coinbag_combined.glb::PackedScene::3803578446728005738::1798156128::1798159222::1::::<><><>0<>0<>799cff208a6b2f833117d0a00d076e9b<>res://.godot/imported/coinbag_combined.glb-6acf8c5a10a68fb606015b9125c27707.scn::uid://b31ekx1d3eie2::::res://assets/coinbag_combined_coinbag_albedo.png<>uid://ccs72v37rn86p::::res://assets/coinbag_combined_coinbag_normal.png
 coinbag_combined_coinbag_albedo.png::CompressedTexture2D::4405644101449535235::1798159222::1798159226::1::::<><><>0<>0<>28f4ad05f1a2a68dd9291ad75faf4a29<>res://.godot/imported/coinbag_combined_coinbag_albedo.png-55f25d327c47ebd53d1c0651bd820d23.s3tc.ctex::
 coinbag_combined_coinbag_normal.png::CompressedTexture2D::4952370162161380009::1798159222::1798159226::1::::<><><>0<>0<>63f3ab01451913ff3f3f57b8297523c1<>res://.godot/imported/coinbag_combined_coinbag_normal.png-74f71d30fda665c396ba662c365bad6b.s3tc.ctex::
-crayon_melted_LP.glb::PackedScene::5085859202159824142::1798156130::1798159222::1::::<><><>0<>0<>14aac19e72dde29ab591e456614213dc<>res://.godot/imported/crayon_melted_LP.glb-080b39f1570db4d1cf32dc72d853cb6d.scn::
+crayon_melted_LP.glb::PackedScene::5085859202159824142::1798156130::1798665137::1::::<><><>0<>0<>d40d07f099219848039b51e3faee77ba<>res://.godot/imported/crayon_melted_LP.glb-080b39f1570db4d1cf32dc72d853cb6d.scn::
 crayon_undamaged_LP.glb::PackedScene::7798328475156812605::1798156128::1798159223::1::::<><><>0<>0<>e5384d0ab04dd67f617c34e1e3c235fa<>res://.godot/imported/crayon_undamaged_LP.glb-cf82ca05f75731304dad7355fef0ddab.scn::uid://caa2y1ibv4r7e::::res://assets/crayon_undamaged_LP_crayon_red_albedo.png
 crayon_undamaged_LP_crayon_red_albedo.png::CompressedTexture2D::4774524963284812256::1798159223::1798159226::1::::<><><>0<>0<>8ff561e41ccefb78d5a17e7aa94b62e5<>res://.godot/imported/crayon_undamaged_LP_crayon_red_albedo.png-5a61439b041c314c6a43faec29614ec2.s3tc.ctex::
 door.glb::PackedScene::7307567665363255938::1798077194::1798077679::1::::<><><>0<>0<>6e0de6923a0a4c097ee1c2b2435c5309<>res://.godot/imported/door.glb-5cb053f7cc02bdf38c78e8489af277ff.scn::uid://blbpyucd6y75a::::res://assets/door_wood_albedo.png<>uid://1rqlgxs0g3iy::::res://assets/door_wood_normal.png
-doorway_arch.glb::PackedScene::4188573924718273029::1798077197::1798077690::1::::<><><>0<>0<>2d79bbda41a13bbbcfaf7df12c2ba3e0<>res://.godot/imported/doorway_arch.glb-5a28604087361cc407cbe60f32579331.scn::uid://bbeitv4xhp3p1::::res://assets/doorway_arch_castle_wall_albedo.png<>uid://m3tm23re4vpx::::res://assets/doorway_arch_castle_wall_normal.png
+doorway_arch.glb::PackedScene::4188573924718273029::1798077197::1798502826::1::::<><><>0<>0<>fc89f67cf84182e1ebe84f21ecf153de<>res://.godot/imported/doorway_arch.glb-5a28604087361cc407cbe60f32579331.scn::uid://bbeitv4xhp3p1::::res://assets/doorway_arch_castle_wall_albedo.png<>uid://m3tm23re4vpx::::res://assets/doorway_arch_castle_wall_normal.png
 doorway_arch_castle_wall_albedo.png::CompressedTexture2D::2465387853218369936::1798077688::1798077708::1::::<><><>0<>0<>6d45483f22e3dcf66ca8ecbb05436f4c<>res://.godot/imported/doorway_arch_castle_wall_albedo.png-14f93955ef1dd9a79a750bdef8bf6c7b.s3tc.ctex::
 doorway_arch_castle_wall_normal.png::CompressedTexture2D::901245215323373617::1798077687::1798077708::1::::<><><>0<>0<>1862087543c552b379442b77a85d17e2<>res://.godot/imported/doorway_arch_castle_wall_normal.png-0e3b41a201d5d575cf3f89c92517d9df.s3tc.ctex::
 door_L.glb::PackedScene::1006042188335564017::1798036213::1798037015::1::::<><><>0<>0<>4f4d13056c475dac4c5222ad79c34aee<>res://.godot/imported/door_L.glb-5240da43642a7107fdf751827026e1be.scn::
 door_R.glb::PackedScene::5554805753493973140::1798036216::1798037015::1::::<><><>0<>0<>72dbc5550622e1b9b943bd8bd9223960<>res://.godot/imported/door_R.glb-16af0b3c02e02b7c4c3dfcd459bde3cc.scn::
 door_wood_albedo.png::CompressedTexture2D::3161517009146057228::1798077674::1798077708::1::::<><><>0<>0<>24424537125a32cb9d9a675e26c6fdbf<>res://.godot/imported/door_wood_albedo.png-6c5f0d88b1c79d5795d65bb8c4be0d78.s3tc.ctex::
 door_wood_normal.png::CompressedTexture2D::1860995823547192408::1798077674::1798077708::1::::<><><>0<>0<>f14c9add405d1afa9c4e07887cde9bf0<>res://.godot/imported/door_wood_normal.png-f3be9dc57c1a5372695c602660cf8302.s3tc.ctex::
-dragon_sleeping.glb::PackedScene::4949229832114515970::1798417494::1798422248::1::::<><><>0<>0<>72e2ccf389ea6e95224c98f8102872e7<>res://.godot/imported/dragon_sleeping.glb-dfb79920ca78d019ce8a00cc9b254b29.scn::
+dragon_sleeping.glb::PackedScene::4949229832114515970::1798417494::1798501582::1::::<><><>0<>0<>630819c4096c2d16de02f968dc316c3c<>res://.godot/imported/dragon_sleeping.glb-dfb79920ca78d019ce8a00cc9b254b29.scn::
+mountain.glb::PackedScene::6946870591126462406::1798503987::1798504261::1::::<><><>0<>0<>e6a371df4c87e089dad1c3a4f7a07b47<>res://.godot/imported/mountain.glb-34d82490110f3eeb5912611f21030732.scn::uid://dbbrnm0oaha0::::res://assets/mountain_mountain_albedo.png
+mountain_mountain_albedo.png::CompressedTexture2D::212722686653113909::1798504228::1798504273::1::::<><><>0<>0<>03f16b3c4d3fc49a4cfc1cafec3401d4<>res://.godot/imported/mountain_mountain_albedo.png-5bb0dcd74465a5f98b4efe2378cdb13b.s3tc.ctex::
+room_wall.tscn::PackedScene::1519070124840878727::1798674982::0::1::::<><><>0<>0<><>::res://assets/castle_wall.tres
+room_floor.tscn::PackedScene::1485141835490803356::1798674805::0::1::::<><><>0<>0<><>::res://assets/castle_wall.tres
 spiral_stairs.glb::PackedScene::3438594175268547079::1798036225::1798405926::1::::<><><>0<>0<>0e840745f9f79768250cbf3348cd5405<>res://.godot/imported/spiral_stairs.glb-e48f58194234674b10a92055ff8c04bf.scn::
-staircase_inner_column.glb::PackedScene::426728251425461649::1798077203::1798077693::1::::<><><>0<>0<>8d6532427abc9de1a2e2897588baee9a<>res://.godot/imported/staircase_inner_column.glb-a07b4ae91dd860624b1488428388dc2a.scn::uid://bps1jouhu801p::::res://assets/staircase_inner_column_castle_wall_albedo.png<>uid://beq38fqv8eiwl::::res://assets/staircase_inner_column_castle_wall_normal.png
+staircase_inner_column.glb::PackedScene::426728251425461649::1798077203::1798501536::1::::<><><>0<>0<>8e3960b2e17f37fe03bb0f0c8ee5d37a<>res://.godot/imported/staircase_inner_column.glb-a07b4ae91dd860624b1488428388dc2a.scn::uid://bps1jouhu801p::::res://assets/staircase_inner_column_castle_wall_albedo.png<>uid://beq38fqv8eiwl::::res://assets/staircase_inner_column_castle_wall_normal.png
 staircase_inner_column_castle_wall_albedo.png::CompressedTexture2D::3478007618362826767::1798077692::1798077708::1::::<><><>0<>0<>8df39aea3f07b0bb05a7f78feb40caa6<>res://.godot/imported/staircase_inner_column_castle_wall_albedo.png-3dfe9005f56be01971937951842c9dfd.s3tc.ctex::
 staircase_inner_column_castle_wall_normal.png::CompressedTexture2D::2701965397638541159::1798077690::1798077708::1::::<><><>0<>0<>4a5c842a3cd3634492505523b0583edf<>res://.godot/imported/staircase_inner_column_castle_wall_normal.png-02ea15f9d0c8cdd9fb17f332094ba2c6.s3tc.ctex::
-staircase_outer.glb::PackedScene::627916173711324402::1798077190::1798077697::1::::<><><>0<>0<>2da6a7c83f133ca3617539d8dbff522d<>res://.godot/imported/staircase_outer.glb-ab97fa206a4ee844e88a4cb16ff176cb.scn::uid://daj7y3ssb3gvh::::res://assets/staircase_outer_castle_wall_albedo.png<>uid://c03bkuos7ung0::::res://assets/staircase_outer_castle_wall_normal.png
+staircase_outer.glb::PackedScene::627916173711324402::1798077190::1798501554::1::::<><><>0<>0<>34626c80d9e5d489de95aceb6cf26fdf<>res://.godot/imported/staircase_outer.glb-ab97fa206a4ee844e88a4cb16ff176cb.scn::uid://daj7y3ssb3gvh::::res://assets/staircase_outer_castle_wall_albedo.png<>uid://c03bkuos7ung0::::res://assets/staircase_outer_castle_wall_normal.png
 staircase_outer_castle_wall_albedo.png::CompressedTexture2D::7179828752968651161::1798077696::1798077708::1::::<><><>0<>0<>e1a12ae187dff49d37e0693c725d9faf<>res://.godot/imported/staircase_outer_castle_wall_albedo.png-7d32fd3ab6ea9af103cb5cc2b2745038.s3tc.ctex::
 staircase_outer_castle_wall_normal.png::CompressedTexture2D::6585444683338167289::1798077694::1798077708::1::::<><><>0<>0<>836f721e42c94a49bf0add5cf910aad0<>res://.godot/imported/staircase_outer_castle_wall_normal.png-91b264836e8befbf7a22a29a2880e628.s3tc.ctex::
+stone_bricks_64_albedo.png::CompressedTexture2D::8594665814897798477::1798677994::1798678149::1::::<><><>0<>0<>a1d5bd01ae1237c99aab7e6790e276dd<>res://.godot/imported/stone_bricks_64_albedo.png-9876a163f243fb8dff5f2a721508a878.ctex::
+stone_bricks_64_normal.png::CompressedTexture2D::327711018913022198::1798678124::1798678149::1::::<><><>0<>0<>6af8b7bc388ada9bc9b1fe16bcaf9c82<>res://.godot/imported/stone_bricks_64_normal.png-71210622cf7245737c3405977526e7ab.ctex::
+thatched_straw_64_albedo.png::CompressedTexture2D::2488217510919163076::1798669075::1798669203::1::::<><><>0<>0<>7abdee52016fe426d0f39cd9d5d00d61<>res://.godot/imported/thatched_straw_64_albedo.png-53c9f2912aa4f29b86c38a313e6784a7.ctex::
+thatched_straw_64_normal.png::CompressedTexture2D::1344938526379126911::1798669073::1798669203::1::::<><><>0<>0<>dec8b32ed31e9166751c0df38be53105<>res://.godot/imported/thatched_straw_64_normal.png-d751f425aa7cf7c2aa846579585929d0.ctex::
 toy_box_base.glb::PackedScene::1740106360471535995::1798156135::1798159223::1::::<><><>0<>0<>d5b6b638e761adf4f7fc3b3634c3d1d2<>res://.godot/imported/toy_box_base.glb-85711126406526100ebc29248af879ef.scn::
 toy_box_lid.glb::PackedScene::7832205134113933061::1798156133::1798159224::1::::<><><>0<>0<>661599378f3a62cb43b8b4d0bb99a72f<>res://.godot/imported/toy_box_lid.glb-312dbb1c2a6dbc34a8912d562bfa688b.scn::
-::res://assets/music/::1798422236
-charwick extended naughty ver.mp3::AudioStreamMP3::7688318744306313039::1798400443::1798422235::1::::<><><>0<>0<>f978691fdd417855c9f7e306aa5b4a7b<>res://.godot/imported/charwick extended naughty ver.mp3-97c98d9283fc1241230ec893310e4f5b.mp3str::
+village_hut_type_1.glb::PackedScene::6921282444296038626::1798503987::1798504262::1::::<><><>0<>0<>505faa0a52ba856d7197ca9a63e7541f<>res://.godot/imported/village_hut_type_1.glb-ad46ac3efe4840774c6ef27f6e32d2de.scn::
+village_hut_type_2.glb::PackedScene::7661955230357628758::1798503987::1798504263::1::::<><><>0<>0<>5257b2453c1f270d41a4d762d5926b6a<>res://.godot/imported/village_hut_type_2.glb-de95319a959476536fe492c95f212fa8.scn::
+village_well.glb::PackedScene::5883506257435088127::1798503987::1798504264::1::::<><><>0<>0<>201c9a963e384f90333e8d4be782b1c6<>res://.godot/imported/village_well.glb-30e3873aa253d6a47553a1e8063a962e.scn::
+::res://assets/music/::1798668386
+charwick extended naughty ver.mp3::AudioStreamMP3::7688318744306313039::1798400443::1798668386::1::::<><><>0<>0<>9eb683cf4820fcbc8f454866f70f5359<>res://.godot/imported/charwick extended naughty ver.mp3-97c98d9283fc1241230ec893310e4f5b.mp3str::
 charwick extended.mp3::AudioStreamMP3::928685715057965049::1798400447::1798422235::1::::<><><>0<>0<>ad625292fcde4949384a8ad106e85d60<>res://.godot/imported/charwick extended.mp3-af699277873c8ec2caffb6e4fbbdbb9a.mp3str::
 glow naughty extended.mp3::AudioStreamMP3::8550270528193037664::1798400427::1798422235::1::::<><><>0<>0<>b6f3de9a48c9041e1a0aa8d031cab5ed<>res://.godot/imported/glow naughty extended.mp3-ad9f42fee00a21190f67cbd5d2c1b254.mp3str::
 glow normal extended.mp3::AudioStreamMP3::9083411139796241022::1798400430::1798422235::1::::<><><>0<>0<>f7d82297ccdec7a620bcd4f3da1c9548<>res://.godot/imported/glow normal extended.mp3-0c6ba509310b444b003a27d6bc2e4f9d.mp3str::
@@ -47,19 +59,30 @@ gruntle extended naughty ver.mp3::AudioStreamMP3::7384437082573515721::179840043
 gruntle extended normal.mp3::AudioStreamMP3::3752303368805235365::1798400440::1798422235::1::::<><><>0<>0<>7b1fc257dac13356532fd894600c3dd5<>res://.godot/imported/gruntle extended normal.mp3-ed447525d30ceb5adfc64d7fe7bf4553.mp3str::
 skeel naughty extended.mp3::AudioStreamMP3::74133437207898540::1798400452::1798422235::1::::<><><>0<>0<>915859ab3524c8c4238280b04a4f11ee<>res://.godot/imported/skeel naughty extended.mp3-fed894959a2c93c5412d5c78aa84ab94.mp3str::
 skeel normal extended.mp3::AudioStreamMP3::180040508591749536::1798400460::1798422236::1::::<><><>0<>0<>5f6a91e01ae880b8e09accfbe896b944<>res://.godot/imported/skeel normal extended.mp3-f10437c356ae37e651bed05a3ba81449.mp3str::
-::res://data/::1798077595
+::res://data/::1798462616
 interaction_data.json::JSON::-1::1798077595::0::1::::<><><>0<>0<><>::
+room_music.json::JSON::-1::1798462616::0::1::::<><><>0<>0<><>::
 ::res://Design docs/::1797545786
 ::res://scenes/::1798159664
-::res://scenes/components/::1798406224
-krampus.tscn::PackedScene::5231742918795028794::1798406224::0::1::::<><><>0<>0<><>::uid://dfne6jgjc1nsw::::res://scripts/krampus.gd
-::res://scenes/game/::1798423950
-game.tscn::PackedScene::3545738878703142375::1798423950::0::1::::<><><>0<>0<><>::uid://cw4d2vgm6qkd1::::res://assets/atrium_floor.glb<>uid://cgskbn8ldckm1::::res://scenes/components/krampus.tscn<>uid://c383n47f2yrq7::::res://assets/atrium_corner.glb<>uid://gcyffwpg6k22::::res://assets/staircase_inner_column.glb<>uid://bo8xe5djepaot::::res://assets/spiral_stairs.glb<>uid://i7fxm6b4etru::::res://assets/staircase_outer.glb<>uid://ollmrii6wa30::::res://assets/door_L.glb<>uid://cle13sdvriqe3::::res://assets/door_R.glb<>uid://b0w8g24wxf15j::::res://assets/doorway_arch.glb<>uid://dcd3tpaaklf43::::res://assets/door.glb<>uid://y16kd65mh4pr::::res://assets/toy_box_base.glb<>uid://djt8jlbqws54d::::res://assets/toy_box_lid.glb
+::res://scenes/components/::1798677908
+krampus.tscn::PackedScene::5231742918795028794::1798676154::0::1::::<><><>0<>0<><>::uid://dfne6jgjc1nsw::::res://scripts/krampus.gd
+gruntle.tscn::PackedScene::2887056258139423764::1798677474::0::1::::<><><>0<>0<><>::uid://i3atwqbb6u3i::::res://scripts/classes/Room.gd
+charwick.tscn::PackedScene::7371083592209279189::1798677492::0::1::::<><><>0<>0<><>::uid://i3atwqbb6u3i::::res://scripts/classes/Room.gd
+glow.tscn::PackedScene::7812568412464706310::1798677908::0::1::::<><><>0<>0<><>::uid://i3atwqbb6u3i::::res://scripts/classes/Room.gd
+skeel.tscn::PackedScene::4252733538429486027::1798677504::0::1::::<><><>0<>0<><>::uid://i3atwqbb6u3i::::res://scripts/classes/Room.gd
+room.tscn::PackedScene::5044773321972838113::1798675034::0::1::::<><><>0<>0<><>::uid://i3atwqbb6u3i::::res://scripts/classes/Room.gd<>uid://vfocl25eh1b1::::res://assets/room_floor.tscn<>uid://vv34lwa7xvsx::::res://assets/room_wall.tscn
+sfx.tscn::PackedScene::5257936854336316712::1798668193::0::1::::<><><>0<>0<><>::uid://wbcfb8s6kw77::::res://scripts/sfx.gd
+::res://scenes/game/::1798674609
+game.gd::GDScript::6281725792526193524::1798464073::0::1::::<>Node3D<><>0<>0<><>::
+game.tscn::PackedScene::3545738878703142375::1798674609::0::1::::<><><>0<>0<><>::uid://cw4d2vgm6qkd1::::res://assets/atrium_floor.glb<>uid://cgskbn8ldckm1::::res://scenes/components/krampus.tscn<>uid://cvq6dutpoi8my::::res://scenes/game/game.gd<>uid://c383n47f2yrq7::::res://assets/atrium_corner.glb<>uid://gcyffwpg6k22::::res://assets/staircase_inner_column.glb<>uid://bo8xe5djepaot::::res://assets/spiral_stairs.glb<>uid://i7fxm6b4etru::::res://assets/staircase_outer.glb<>uid://ollmrii6wa30::::res://assets/door_L.glb<>uid://cle13sdvriqe3::::res://assets/door_R.glb<>uid://b0w8g24wxf15j::::res://assets/doorway_arch.glb<>uid://dcd3tpaaklf43::::res://assets/door.glb<>uid://y16kd65mh4pr::::res://assets/toy_box_base.glb<>uid://djt8jlbqws54d::::res://assets/toy_box_lid.glb<>uid://cd4yxdtrsusdt::::res://scenes/components/room.tscn<>uid://ccrpdevsf50r3::::res://assets/dragon_sleeping.glb<>uid://cepvmf4cvp83k::::res://assets/crayon_melted_LP.glb<>uid://bugqm716nuaes::::res://assets/coinbag_combined.glb<>uid://bsert3gudl364::::res://scripts/classes/InteractableObject.gd<>res://assets/castle_wall.tres
 settings_menu.tscn::PackedScene::7709010166034165950::1798235793::0::1::::<><><>0<>0<><>::
-title_screen.tscn::PackedScene::125349603313553069::1798402008::0::1::::<><><>0<>0<><>::uid://d4efsefdhxrpk::::res://title_screen.gd
-::res://scripts/::1798407761
-krampus.gd::GDScript::7537341890045966654::1798407761::0::1::::<>CharacterBody3D<><>0<>0<><>::
-::res://scripts/classes/::1798243474
-InteractableObject.gd::GDScript::3659144979990959795::1798243474::0::1::::InteractableObject<>Node<><>0<>0<><>::
+title_screen.tscn::PackedScene::125349603313553069::1798665243::0::1::::<><><>0<>0<><>::uid://d4efsefdhxrpk::::res://scripts/title_screen.gd
+::res://scripts/::1798668193
+krampus.gd::GDScript::7537341890045966654::1798575217::0::1::::<>CharacterBody3D<><>0<>0<><>::
+sfx.gd::GDScript::1546349405107409144::1798668193::0::1::::<>Node3D<><>0<>0<><>::
+title_screen.gd::GDScript::9203331974816609300::1798159862::0::1::::<>Control<><>0<>0<><>::
+::res://scripts/classes/::1798677877
+InteractableObject.gd::GDScript::3659144979990959795::1798676072::0::1::::InteractableObject<>StaticBody3D<><>0<>0<><>::
+Room.gd::GDScript::619348436580713912::1798677877::0::1::::Room<>Area3D<><>0<>0<><>::
 State.gd::GDScript::2991251703846951202::1798160499::0::1::::State<>Node<><>0<>0<><>::
 StateMachine.gd::GDScript::6621108565617563094::1798160550::0::1::::StateMachine<>Node<><>0<>0<><>::

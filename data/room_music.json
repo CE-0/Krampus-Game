@@ -1,6 +1,18 @@
 {
-	"Gruntle": ["gruntle extended normal.mp3", "gruntle extended naughty ver.mp3"],
-	"Charwick": ["charwick extended.mp3", "charwick extended naughty ver.mp3"], 
-	"Skeel":["skeel normal extended.mp3", "skeel naughty extended.mp3"], 
-	"Glow": ["glow normal extended.mp3", "glow naughty extended.mp3"]
+	"Gruntle": {
+		"nice": "gruntle extended normal.mp3", 
+		"naughty": "gruntle extended naughty ver.mp3" 
+	},
+	"Charwick": {
+		"nice": "charwick extended.mp3", 
+		"naughty": "charwick extended naughty ver.mp3"
+	},
+	"Skeel": {
+		"nice": "skeel normal extended.mp3", 
+		"naughty": "skeel naughty extended.mp3"
+	}, 
+	"Glow": {
+		"nice": "glow normal extended.mp3", 
+		"naughty": "glow naughty extended.mp3"
+	}
 }

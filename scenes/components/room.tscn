@@ -1,6 +1,13 @@
 [gd_scene format=3 uid="uid://cd4yxdtrsusdt"]
 
-[ext_resource type="Script" uid="uid://i3atwqbb6u3i" path="res://room.gd" id="1_agyv5"]
+[ext_resource type="Script" uid="uid://i3atwqbb6u3i" path="res://scripts/classes/Room.gd" id="1_agyv5"]
+[ext_resource type="PackedScene" uid="uid://vfocl25eh1b1" path="res://assets/room_floor.tscn" id="2_maom3"]
+[ext_resource type="PackedScene" uid="uid://vv34lwa7xvsx" path="res://assets/room_wall.tscn" id="3_yejfa"]
 
 [node name="Room" type="Area3D" unique_id=1592546527]
 script = ExtResource("1_agyv5")
+
+[node name="Room Floor" parent="." unique_id=533460905 instance=ExtResource("2_maom3")]
+
+[node name="Room Wall" parent="." unique_id=506928296 instance=ExtResource("3_yejfa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)

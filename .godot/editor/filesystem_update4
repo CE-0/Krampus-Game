@@ -1,5 +1,13 @@
 res://scenes/game/game.tscn
-res://room.gd
 res://scenes/components/room.tscn
-res://data/room_music.json
-res://global.gd
+res://InteractableObject.tscn
+res://scripts/classes/InteractableObject.gd
+res://scenes/components/krampus.tscn
+res://scenes/components/glow.tscn
+res://scripts/classes/Room.gd
+res://scenes/components/gruntle.tscn
+res://scenes/components/charwick.tscn
+res://scenes/components/skeel.tscn
+res://assets/room_floor.tscn
+res://scripts/krampus.gd
+res://data/interaction_data.json

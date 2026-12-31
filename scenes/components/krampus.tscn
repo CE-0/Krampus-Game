@@ -2,22 +2,38 @@
 
 [ext_resource type="Script" uid="uid://dfne6jgjc1nsw" path="res://scripts/krampus.gd" id="1_wokmh"]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_ic7tg"]
-size = Vector3(1.0906982, 1.4824219, 1)
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_1frfo"]
+radius = 0.10449219
+height = 0.7885933
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_ic7tg"]
+radius = 0.08691406
+height = 0.7093506
 
 [node name="Krampus" type="CharacterBody3D" unique_id=732424249]
 script = ExtResource("1_wokmh")
 
-[node name="Head" type="Node3D" parent="." unique_id=138106171]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6755271, 0)
-
-[node name="RayCast3D" type="RayCast3D" parent="Head" unique_id=1709069800]
-target_position = Vector3(0, 0, -10)
+[node name="Head" type="Node3D" parent="." unique_id=930901519]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.0148079, 0)
 
 [node name="Camera3D" type="Camera3D" parent="Head" unique_id=1825982986]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6755271, 0)
+current = true
+
+[node name="Text box" type="Label" parent="Head/Camera3D" unique_id=1575269552]
+offset_right = 40.0
+offset_bottom = 23.0
 
 [node name="State Machine" type="Node" parent="." unique_id=397963037]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1064433006]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.04534912, 0.24121094, 0)
-shape = SubResource("BoxShape3D_ic7tg")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.015041828, -0.6604519, 0)
+shape = SubResource("CapsuleShape3D_1frfo")
+
+[node name="RayCast3D" type="RayCast3D" parent="." unique_id=1709069800]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6755271, 0)
+target_position = Vector3(0, 0, -10)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=890988260]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.6453247, 0)
+mesh = SubResource("CapsuleMesh_ic7tg")

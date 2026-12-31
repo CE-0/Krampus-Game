@@ -1,10 +1,15 @@
 {
 	"interactions": 
 	{
-		"melted_crayons": 
+		"Melted Crayons": 
 		{
-			"text": ["I think these used to be crayons", "Not very nice to make a mess like this", "I mean, someone's gotta clean it up"], 
+			"text": "I think these used to be crayons. Not very nice to make a mess like this. I mean, someone's gotta clean it up", 
 			"score": -10
+		},
+		
+		"Shut Toy Box": {
+			"text": "Would you a look at that, not a single toy in out-of-place. Good job, kid.",
+			"score": 5
 		}
 	}
 }
