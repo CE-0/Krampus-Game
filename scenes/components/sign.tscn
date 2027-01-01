@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dom3k6f5exxrb"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_ic7tg"]
+radius = 1.0913086
+height = 2.1826172
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ic7tg"]
+metallic = 0.67
+metallic_specular = 0.11
+
+[node name="MeshInstance3D" type="MeshInstance3D" unique_id=1037701281]
+transform = Transform3D(1, 0, 0, 0, 0.37651342, 0, 0, 0, 0.012262464, 0, 0, 0)
+mesh = SubResource("CapsuleMesh_ic7tg")
+surface_material_override/0 = SubResource("StandardMaterial3D_ic7tg")
+
+[node name="Label3D" type="Label3D" parent="." unique_id=1373261328]
+transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0, 0, 6.9900618)
+pixel_size = 0.01
+modulate = Color(4.933402e-07, 0.29635456, 0.2647003, 1)
+text = "GLOW"

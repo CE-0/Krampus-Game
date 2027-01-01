@@ -40,6 +40,17 @@ materials/extract=0
 materials/extract_format=0
 materials/extract_path=""
 _subresources={
+"meshes": {
+"dragon_sleeping_Cube_008": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/meshes/dragon_sleeping.tres",
+"save_to_file/path": "uid://dbbc3a8h84edm"
+}
+},
 "nodes": {
 "PATH:bed": {
 "generate/physics": true

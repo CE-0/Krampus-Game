@@ -1,13 +1,72 @@
 [gd_scene format=3 uid="uid://ddauw1lgqrx06"]
 
 [ext_resource type="Script" uid="uid://i3atwqbb6u3i" path="res://scripts/classes/Room.gd" id="1_fe58l"]
+[ext_resource type="PackedScene" uid="uid://vv34lwa7xvsx" path="res://assets/room_wall.tscn" id="2_1egty"]
+[ext_resource type="Script" uid="uid://bsert3gudl364" path="res://scripts/classes/InteractableObject.gd" id="2_c4c74"]
+[ext_resource type="ArrayMesh" uid="uid://bx1ueo3bed6bk" path="res://assets/meshes/crayon_melted.tres" id="3_cfo42"]
+[ext_resource type="ArrayMesh" uid="uid://cdqg6s68cmmcv" path="res://assets/meshes/crayon.tres" id="4_cs4fy"]
+[ext_resource type="ArrayMesh" uid="uid://bihi0jexyxp38" path="res://assets/meshes/coinbag.tres" id="5_cs4fy"]
+[ext_resource type="PackedScene" uid="uid://vfocl25eh1b1" path="res://assets/room_floor.tscn" id="6_fcfon"]
+[ext_resource type="PackedScene" uid="uid://ccrpdevsf50r3" path="res://assets/dragon_sleeping.glb" id="7_2k26m"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_v7pbt"]
+points = PackedVector3Array(0.019496242, 0.0039006267, 0.006099215, -0.010098119, 0.0023006266, -0.0107, -0.014097493, 0.0015000002, -0.0098998435, -0.021299371, 0.011898121, 0.0036987453, 0.02029812, 0.0111, -0.0034965554, -0.01569624, 0.000700627, 0.007699528, 0.02029812, 0.000700627, -0.0034965554, -0.022096239, 0.011898121, -0.0050968686, -0.022096239, -9.999983e-05, -0.0010960859, 0.015496868, 0.010299373, 0.0052990583, 0.009893735, 0.000700627, 0.009299841, 0.0066912295, 0.0070981206, -0.009097651, -0.022096239, 0.0095, 0.006099215, 0.0275, 0.0070981206, -0.0034965554, -0.0060987463, 0.0023006266, 0.010099998, 0.015496868, 0.011898121, 0.0028985888, -0.023699999, 0.0031, -0.005897025, 0.021891855, 0.0047, -0.0066971816, 0.00030125352, -9.999983e-05, -0.0066971816, 0.009893735, -9.999983e-05, 0.008499685, 0.0275, 0.0047, 0.0012982757, -0.023699999, 0.0023006266, 0.004498902, -0.00929624, 0.0063, -0.0107, -0.014899371, 0.0127, -0.0018962424, 0.024292482, 0.008699373, 0.0028985888, 0.005894362, 0.0063, 0.008499685, 0.015496868, 0.011898121, -0.0034965554, -0.021299371, 0.0055018794, -0.008297495, 0.007493109, 0.0015000002, -0.008297495, -0.007697493, -9.999983e-05, 0.009299841, 0.0147, 0.010299373, -0.005897025, 0.02029812, 0.000700627, 0.0028985888)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_3q08b"]
+points = PackedVector3Array(0.06481966, 0.0039640483, 0.015097258, -0.075949505, 0.1161991, 0.00462293, -0.07583785, 0.118760236, 0.0020231144, 0.02801917, 0.1472707, 0.064300805, 0.020194106, 0.15493473, -0.0679091, -0.031461563, 0.010219936, -0.06762193, -0.031762112, 0.0068575353, 0.06715096, -0.06023219, 0.16550326, 0.04097465, -0.059973393, 0.15999787, -0.047081508, 0.05386992, 0.009901619, -0.05235189, 0.06701255, 0.13952595, -0.013542086, -0.07352331, 0.009374626, -0.010994654, 0.051214308, 0.01000256, 0.05633328, -0.023900872, 0.1447998, 0.07223714, -0.06790007, 0.009849401, 0.03311495, 0.009863543, 0.009717502, 0.074733295, 0.0641041, 0.13670081, 0.025266776, -0.03449688, 0.166002, -0.06328914, 0.007278606, 0.009622252, -0.073357135, 0.074534215, 0.00997579, 0.0071875756, -0.050113056, 0.004049735, -0.044951063, 0.027883925, 0.1521485, 0.056247924, -0.07090611, 0.17104004, 0.009840698, 0.048644945, 0.14709729, -0.049715236, -0.013489875, 0.15251863, -0.0732855, -0.049677204, 0.15228991, 0.058939815, -0.057523876, 0.00985107, -0.04719449, 0.06906132, 0.010294118, -0.028889084, -0.07352018, 0.1606105, -0.021426665, -0.068222634, 0.15790725, 0.035885673, 0.03080477, 0.0066898516, -0.06582112, 0.0072597107, 0.14982444, 0.07203961)
 
 [node name="Charwick" type="Area3D" unique_id=558502764]
 script = ExtResource("1_fe58l")
+dragon = "Charwick"
 metadata/_custom_type_script = "uid://i3atwqbb6u3i"
+
+[node name="Room Wall" parent="." unique_id=506928296 instance=ExtResource("2_1egty")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.0807333, 0, -9.164503)
 
 [node name="nice" type="Node3D" parent="." unique_id=1253953815]
 process_mode = 4
 
+[node name="Crayon" type="Node3D" parent="nice" unique_id=1867390942]
+script = ExtResource("2_c4c74")
+obj_name = "Crayon"
+metadata/_custom_type_script = "uid://bsert3gudl364"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="nice/Crayon" unique_id=181812885]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -4.3572383, 0.029455423, -2.0668595)
+mesh = ExtResource("4_cs4fy")
+
 [node name="naughty" type="Node3D" parent="." unique_id=1725466914]
 process_mode = 4
+
+[node name="Melted Crayon" type="Node3D" parent="naughty" unique_id=870909986]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.42018834, -4.9991302)
+script = ExtResource("2_c4c74")
+obj_name = "Melted Crayon"
+metadata/_custom_type_script = "uid://bsert3gudl364"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="naughty/Melted Crayon" unique_id=359678557]
+mesh = ExtResource("3_cfo42")
+
+[node name="Area3D" type="Area3D" parent="naughty/Melted Crayon" unique_id=621351224]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="naughty/Melted Crayon/Area3D" unique_id=1708642622]
+shape = SubResource("ConvexPolygonShape3D_v7pbt")
+
+[node name="Coin Bag" type="Node3D" parent="naughty" unique_id=1841324267]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.42425236, -2.6408157)
+script = ExtResource("2_c4c74")
+obj_name = "Coin Bag"
+metadata/_custom_type_script = "uid://bsert3gudl364"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="naughty/Coin Bag" unique_id=1566308260]
+mesh = ExtResource("5_cs4fy")
+
+[node name="Area3D" type="Area3D" parent="naughty/Coin Bag" unique_id=158776444]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="naughty/Coin Bag/Area3D" unique_id=2016987137]
+shape = SubResource("ConvexPolygonShape3D_3q08b")
+
+[node name="Room Floor" parent="." unique_id=533460905 instance=ExtResource("6_fcfon")]
+
+[node name="dragon_sleeping" parent="." unique_id=35166253 instance=ExtResource("7_2k26m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.40263724, -8.287116)

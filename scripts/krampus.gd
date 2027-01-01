@@ -5,6 +5,7 @@ const JUMP_VELOCITY = 4.5
 
 @onready var head = $Head 
 @onready var cam : Camera3D = $"Head/Camera3D" 
+@onready var tb = $"Head/Camera3D/Text box"
 
 @export var mouse_sensitivity = 0.01
 

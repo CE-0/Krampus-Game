@@ -1,13 +1,20 @@
 [gd_scene format=3 uid="uid://vv34lwa7xvsx"]
 
-[ext_resource type="Material" path="res://assets/castle_wall.tres" id="1_hxon1"]
+[ext_resource type="Material" uid="uid://by1dfvdpirlee" path="res://assets/castle_wall.tres" id="1_hxon1"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_ic7tg"]
-size = Vector3(5, 3, 0.001)
+size = Vector3(10.603821, 3.5, 0.001)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_hxon1"]
+points = PackedVector3Array(-5.383949, -1.8341571, -0.0846242, 5.383949, 1.8687571, 0.0836242, 5.383949, 1.8687571, -0.0846242, -5.383949, 1.8687571, 0.0836242, 5.383949, -1.8341571, 0.0836242, 5.383949, -1.8341571, -0.0846242, -5.383949, 1.8687571, -0.0846242, -5.383949, -1.8341571, 0.0836242)
 
 [node name="Room Wall" type="StaticBody3D" unique_id=506928296]
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=769108147]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 1, -0.4995)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.8019104, 1.25, -0.4995)
 mesh = SubResource("BoxMesh_ic7tg")
 surface_material_override/0 = ExtResource("1_hxon1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1891434867]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.8019104, 1.25, -0.4995)
+shape = SubResource("ConvexPolygonShape3D_hxon1")

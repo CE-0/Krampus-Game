@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://b1yqwbkvejp2"]
 
 [ext_resource type="Script" uid="uid://d4efsefdhxrpk" path="res://scripts/title_screen.gd" id="1_amlxd"]
+[ext_resource type="AudioStream" uid="uid://8bhaj6b4u8xl" path="res://assets/music/krampus concept.mp3" id="2_3t1qn"]
 
 [node name="title screen" type="Control" unique_id=1054066404]
 layout_mode = 3
@@ -13,30 +14,123 @@ script = ExtResource("1_amlxd")
 
 [node name="Label" type="Label" parent="." unique_id=1630997289]
 layout_mode = 0
-offset_right = 136.0
-offset_bottom = 23.0
+offset_left = 403.0
+offset_top = 92.0
+offset_right = 539.0
+offset_bottom = 115.0
 text = "Night of Krampus"
 
-[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1099312664]
+[node name="Main Menu" type="VBoxContainer" parent="." unique_id=1099312664]
 layout_mode = 0
-offset_top = 35.0
-offset_right = 82.0
-offset_bottom = 101.0
+offset_left = 418.0
+offset_top = 165.0
+offset_right = 500.0
+offset_bottom = 231.0
 
-[node name="start button" type="Button" parent="VBoxContainer" unique_id=785341544]
+[node name="start button" type="Button" parent="Main Menu" unique_id=785341544]
 layout_mode = 2
 text = "START"
 
-[node name="settings button" type="Button" parent="VBoxContainer" unique_id=939402628]
+[node name="settings button" type="Button" parent="Main Menu" unique_id=939402628]
 layout_mode = 2
 text = "SETTINGS"
 
 [node name="Label2" type="Label" parent="." unique_id=2065222789]
 layout_mode = 0
-offset_top = 145.0
-offset_right = 259.0
-offset_bottom = 168.0
-text = "Art: eeliigaa, Programming: CE-0, Music: falcon"
+offset_left = 321.0
+offset_top = 287.0
+offset_right = 679.0
+offset_bottom = 310.0
+text = "Art and Design: eeliigaa, Programming: CE-0, Music: falcon"
 
-[connection signal="pressed" from="VBoxContainer/start button" to="." method="to_game"]
-[connection signal="pressed" from="VBoxContainer/settings button" to="." method="to_settings"]
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1946885923]
+stream = ExtResource("2_3t1qn")
+
+[node name="Settings" type="Control" parent="." unique_id=1200948743]
+process_mode = 4
+visible = false
+z_index = 3
+anchors_preset = 0
+offset_left = 421.0
+offset_top = 176.0
+offset_right = 461.0
+offset_bottom = 216.0
+
+[node name="ColorRect" type="ColorRect" parent="Settings" unique_id=851947794]
+layout_mode = 0
+offset_right = 161.0
+offset_bottom = 102.0
+mouse_filter = 2
+color = Color(0.43423486, 0.06798236, 0.02007057, 1)
+
+[node name="BoxContainer2" type="BoxContainer" parent="Settings/ColorRect" unique_id=71677393]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 17.0
+offset_right = 50.0
+offset_bottom = 67.0
+alignment = 2
+vertical = true
+
+[node name="Label" type="Label" parent="Settings/ColorRect/BoxContainer2" unique_id=1182899902]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Music"
+
+[node name="Label2" type="Label" parent="Settings/ColorRect/BoxContainer2" unique_id=244850363]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "SFX"
+
+[node name="BoxContainer" type="BoxContainer" parent="Settings/ColorRect" unique_id=1915316779]
+layout_mode = 0
+offset_left = 62.0
+offset_top = 28.0
+offset_right = 154.0
+offset_bottom = 65.0
+vertical = true
+
+[node name="music volume" type="HSlider" parent="Settings/ColorRect/BoxContainer" unique_id=1574427885]
+layout_mode = 2
+
+[node name="sfx volume" type="HSlider" parent="Settings/ColorRect/BoxContainer" unique_id=238247696]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="Settings/ColorRect" unique_id=1502526995]
+layout_mode = 0
+offset_left = 23.0
+offset_top = 70.0
+offset_right = 63.0
+offset_bottom = 96.0
+theme_override_font_sizes/font_size = 13
+text = "SAVE"
+
+[node name="Button2" type="Button" parent="Settings/ColorRect" unique_id=137074960]
+layout_mode = 0
+offset_left = 93.0
+offset_top = 70.0
+offset_right = 133.0
+offset_bottom = 96.0
+theme_override_font_sizes/font_size = 13
+text = "CANCEL"
+
+[node name="BG" type="ColorRect" parent="Settings" unique_id=883874491]
+z_index = -2
+layout_mode = 0
+offset_left = -417.0
+offset_top = -174.0
+offset_right = 451.0
+offset_bottom = 253.0
+mouse_filter = 2
+color = Color(0, 0, 0, 0.85490197)
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1374550430]
+z_index = -5
+layout_mode = 0
+offset_right = 1162.0
+offset_bottom = 651.0
+mouse_filter = 2
+color = Color(0.021434637, 0.021434635, 0.021434633, 1)
+
+[connection signal="pressed" from="Main Menu/start button" to="." method="to_game"]
+[connection signal="pressed" from="Main Menu/settings button" to="." method="to_settings"]

@@ -1,9 +1,27 @@
 [gd_scene format=3 uid="uid://b1ub5upnt8o1h"]
 
 [ext_resource type="Script" uid="uid://i3atwqbb6u3i" path="res://scripts/classes/Room.gd" id="1_lpm54"]
+[ext_resource type="PackedScene" uid="uid://vfocl25eh1b1" path="res://assets/room_floor.tscn" id="2_kt2lf"]
+[ext_resource type="Script" uid="uid://bsert3gudl364" path="res://scripts/classes/InteractableObject.gd" id="2_s2xso"]
+[ext_resource type="ArrayMesh" uid="uid://wcswh8rmqse5" path="res://assets/meshes/toy_box_base.tres" id="3_5l34x"]
+[ext_resource type="PackedScene" uid="uid://vv34lwa7xvsx" path="res://assets/room_wall.tscn" id="3_jeuf8"]
+[ext_resource type="PackedScene" uid="uid://ccrpdevsf50r3" path="res://assets/dragon_sleeping.glb" id="4_s2xso"]
+[ext_resource type="ArrayMesh" uid="uid://rkl6uh7xe233" path="res://assets/meshes/village_hut_type_1.tres" id="4_wc8ql"]
+[ext_resource type="ArrayMesh" uid="uid://jnl1g01gj1tt" path="res://assets/meshes/village_hut_type_2.tres" id="5_1u473"]
+[ext_resource type="Material" uid="uid://cxp6x4xx3rkdq" path="res://assets/materials/toy_huts.tres" id="5_gdl8e"]
+[ext_resource type="ArrayMesh" uid="uid://d4fcclbvo2g6a" path="res://assets/meshes/village_well.tres" id="6_gdl8e"]
+[ext_resource type="ArrayMesh" uid="uid://s7tfs4m60c15" path="res://assets/meshes/mountain.tres" id="7_phv1q"]
+[ext_resource type="Material" uid="uid://seeibe58sf3l" path="res://assets/materials/toy_well.tres" id="8_gdl8e"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_wli4a"]
+points = PackedVector3Array(0.47045767, 0.39568147, 0.29754844, -0.47309947, 2.7755576e-17, -0.29609, -0.48849633, 2.7755576e-17, -0.28082153, -0.4913329, 0.39797753, -0.2824614, 0.47425574, 0.39727402, -0.2967631, 0.48848704, -1.3877788e-16, 0.2839962, -0.47039837, 0.001132827, 0.2975651, -0.48981336, 0.39736032, 0.28475758, 0.47318578, -2.7755576e-17, -0.29609, 0.4913303, 0.39798024, -0.28246528, -0.47421357, 0.39729264, -0.29679102, 0.48981076, 0.39736307, 0.28476146, 0.47045767, 0.0011439216, 0.29754844, -0.48849633, 5.551115e-17, 0.2839962, -0.47039837, 0.39569256, 0.2975651, 0.48848704, -5.551115e-17, -0.28082153)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ic7tg"]
+size = Vector3(9.9227295, 3.6297607, 9.971313)
 
 [node name="Skeel" type="Area3D" unique_id=1470183502]
 script = ExtResource("1_lpm54")
+dragon = "Skeel"
 metadata/_custom_type_script = "uid://i3atwqbb6u3i"
 
 [node name="nice" type="Node3D" parent="." unique_id=2002147349]
@@ -11,3 +29,54 @@ process_mode = 4
 
 [node name="naughty" type="Node3D" parent="." unique_id=1727844434]
 process_mode = 4
+
+[node name="Open Toy Box" type="Node3D" parent="naughty" unique_id=830512382]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.42028838, -4.202642)
+script = ExtResource("2_s2xso")
+obj_name = "Open Toy Box"
+metadata/_custom_type_script = "uid://bsert3gudl364"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="naughty/Open Toy Box" unique_id=713364036]
+mesh = ExtResource("3_5l34x")
+
+[node name="Area3D" type="Area3D" parent="naughty/Open Toy Box" unique_id=1171180729]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="naughty/Open Toy Box/Area3D" unique_id=410448654]
+shape = SubResource("ConvexPolygonShape3D_wli4a")
+
+[node name="Village" type="Node3D" parent="naughty" unique_id=177472885]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.40112594, -6.1982703)
+script = ExtResource("2_s2xso")
+metadata/_custom_type_script = "uid://bsert3gudl364"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="naughty/Village" unique_id=1220732870]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.10513353)
+mesh = ExtResource("4_wc8ql")
+surface_material_override/0 = ExtResource("5_gdl8e")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="naughty/Village" unique_id=1666129656]
+mesh = ExtResource("5_1u473")
+surface_material_override/0 = ExtResource("5_gdl8e")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="naughty/Village" unique_id=1330643069]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.11594629)
+mesh = ExtResource("6_gdl8e")
+surface_material_override/0 = ExtResource("8_gdl8e")
+surface_material_override/1 = ExtResource("5_gdl8e")
+surface_material_override/2 = ExtResource("5_gdl8e")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="naughty/Village" unique_id=302899448]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.40839338)
+mesh = ExtResource("7_phv1q")
+
+[node name="Room Floor" parent="." unique_id=533460905 instance=ExtResource("2_kt2lf")]
+
+[node name="Room Wall" parent="." unique_id=506928296 instance=ExtResource("3_jeuf8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 1)
+
+[node name="dragon_sleeping" parent="." unique_id=35166253 instance=ExtResource("4_s2xso")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.40263718, -1.2609806)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=985787376]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5835571, 1.3148804, -4.4856567)
+shape = SubResource("BoxShape3D_ic7tg")

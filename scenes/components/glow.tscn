@@ -1,15 +1,25 @@
 [gd_scene format=3 uid="uid://djkp4isejspx3"]
 
 [ext_resource type="Script" uid="uid://i3atwqbb6u3i" path="res://scripts/classes/Room.gd" id="1_8vpq8"]
+[ext_resource type="PackedScene" uid="uid://vfocl25eh1b1" path="res://assets/room_floor.tscn" id="2_adbcd"]
+[ext_resource type="PackedScene" uid="uid://vv34lwa7xvsx" path="res://assets/room_wall.tscn" id="3_j41fc"]
+[ext_resource type="PackedScene" uid="uid://ccrpdevsf50r3" path="res://assets/dragon_sleeping.glb" id="4_j41fc"]
 
 [node name="Glow" type="Area3D" unique_id=1561190118]
 script = ExtResource("1_8vpq8")
+dragon = "Glow"
 metadata/_custom_type_script = "uid://i3atwqbb6u3i"
 
 [node name="nice" type="Node3D" parent="." unique_id=1410799698]
 process_mode = 4
-visible = false
 
 [node name="naughty" type="Node3D" parent="." unique_id=2122486634]
 process_mode = 4
-visible = false
+
+[node name="Room Floor" parent="." unique_id=533460905 instance=ExtResource("2_adbcd")]
+
+[node name="Room Wall" parent="." unique_id=506928296 instance=ExtResource("3_j41fc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.229681, 0, 0.94349504)
+
+[node name="dragon_sleeping" parent="." unique_id=35166253 instance=ExtResource("4_j41fc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.40263724, -2.087832)

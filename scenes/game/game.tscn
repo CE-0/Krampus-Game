@@ -11,12 +11,21 @@
 [ext_resource type="PackedScene" uid="uid://cle13sdvriqe3" path="res://assets/door_R.glb" id="8_ftsea"]
 [ext_resource type="PackedScene" uid="uid://b0w8g24wxf15j" path="res://assets/doorway_arch.glb" id="9_otnwt"]
 [ext_resource type="PackedScene" uid="uid://dcd3tpaaklf43" path="res://assets/door.glb" id="10_3xj4h"]
+[ext_resource type="ArrayMesh" uid="uid://bihi0jexyxp38" path="res://assets/meshes/coinbag.tres" id="13_vaxfo"]
+[ext_resource type="PackedScene" uid="uid://bhernol63kdvo" path="res://scenes/components/gruntle.tscn" id="14_5v6r0"]
+[ext_resource type="PackedScene" uid="uid://ddauw1lgqrx06" path="res://scenes/components/charwick.tscn" id="15_uyinl"]
+[ext_resource type="PackedScene" uid="uid://b1ub5upnt8o1h" path="res://scenes/components/skeel.tscn" id="16_10c2w"]
+[ext_resource type="PackedScene" uid="uid://djkp4isejspx3" path="res://scenes/components/glow.tscn" id="17_pg2xm"]
+[ext_resource type="Script" uid="uid://bsert3gudl364" path="res://scripts/classes/InteractableObject.gd" id="19_10c2w"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_vaxfo"]
+points = PackedVector3Array(0.06481966, 0.0039640483, 0.015097258, -0.075949505, 0.1161991, 0.00462293, -0.07583785, 0.118760236, 0.0020231144, 0.02801917, 0.1472707, 0.064300805, 0.020194106, 0.15493473, -0.0679091, -0.031461563, 0.010219936, -0.06762193, -0.031762112, 0.0068575353, 0.06715096, -0.06023219, 0.16550326, 0.04097465, -0.059973393, 0.15999787, -0.047081508, 0.05386992, 0.009901619, -0.05235189, 0.06701255, 0.13952595, -0.013542086, -0.07352331, 0.009374626, -0.010994654, 0.051214308, 0.01000256, 0.05633328, -0.023900872, 0.1447998, 0.07223714, -0.06790007, 0.009849401, 0.03311495, 0.009863543, 0.009717502, 0.074733295, 0.0641041, 0.13670081, 0.025266776, -0.03449688, 0.166002, -0.06328914, 0.007278606, 0.009622252, -0.073357135, 0.074534215, 0.00997579, 0.0071875756, -0.050113056, 0.004049735, -0.044951063, 0.027883925, 0.1521485, 0.056247924, -0.07090611, 0.17104004, 0.009840698, 0.048644945, 0.14709729, -0.049715236, -0.013489875, 0.15251863, -0.0732855, -0.049677204, 0.15228991, 0.058939815, -0.057523876, 0.00985107, -0.04719449, 0.06906132, 0.010294118, -0.028889084, -0.07352018, 0.1606105, -0.021426665, -0.068222634, 0.15790725, 0.035885673, 0.03080477, 0.0066898516, -0.06582112, 0.0072597107, 0.14982444, 0.07203961)
 
 [node name="game" type="Node3D" unique_id=271518148]
 script = ExtResource("1_vaxfo")
 
 [node name="Krampus" parent="." unique_id=732424249 instance=ExtResource("1_sul5r")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7095957, 1.7488191, -0.38019156)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7020952, 1.0624973, -0.37038064)
 
 [node name="castle" type="Node3D" parent="." unique_id=1270505251]
 
@@ -45,9 +54,50 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2, 0)
 transform = Transform3D(0.010165658, 0, -0.99994844, 0, 1, 0, 0.99994844, 0, 0.010165658, 0, 0, 0)
 
 [node name="atrium_corner4" parent="castle" unique_id=1019885327 instance=ExtResource("3_0sr1o")]
-transform = Transform3D(-0.9927157, 0, -0.12048134, 0, 1, 0, 0.12048134, 0, -0.9927157, 0, 0, 0)
+transform = Transform3D(-0.9998092, 0, -0.019540928, 0, 1, 0, 0.019540928, 0, -0.9998092, -0.013188034, 0, -0.06622779)
 
 [node name="atrium_corner5" parent="castle" unique_id=2063930133 instance=ExtResource("3_0sr1o")]
-transform = Transform3D(0.039534733, 0, 0.99921834, 0, 1, 0, -0.99921834, 0, 0.039534733, 0, 0, 0)
+transform = Transform3D(-0.010484368, 0, 0.99994516, 0, 1, 0, -0.99994516, 0, -0.010484368, 0, 0, 0)
+
+[node name="InteractableObject" type="Node3D" parent="castle" unique_id=1063241530]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5188626, 0.023177803, -1.9811138)
+script = ExtResource("19_10c2w")
+obj_name = "coinbag"
+metadata/_custom_type_script = "uid://bsert3gudl364"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="castle/InteractableObject" unique_id=259218849]
+mesh = ExtResource("13_vaxfo")
+
+[node name="Area3D" type="Area3D" parent="castle/InteractableObject" unique_id=359114361]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="castle/InteractableObject/Area3D" unique_id=889651861]
+shape = SubResource("ConvexPolygonShape3D_vaxfo")
+
+[node name="doorway_arch3" parent="castle" unique_id=142878576 instance=ExtResource("9_otnwt")]
+transform = Transform3D(-0.036972478, 0, -0.9993163, 0, 1, 0, 0.9993163, 0, -0.036972478, 0.065535545, 0.026222348, 0.03256166)
+
+[node name="doorway_arch4" parent="castle" unique_id=1027357405 instance=ExtResource("9_otnwt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.7847733, 0, 0.06590676)
+
+[node name="doorway_arch5" parent="castle" unique_id=550648357 instance=ExtResource("9_otnwt")]
+transform = Transform3D(0.079688445, 0, 0.9968198, 0, 1, 0, -0.9968198, 0, 0.079688445, -0.25809824, 0, -0.03529477)
+
+[node name="Gruntle" parent="castle" unique_id=213849366 instance=ExtResource("14_5v6r0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 9.013895)
+
+[node name="Charwick" parent="castle" unique_id=558502764 instance=ExtResource("15_uyinl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.341623, 0, 0)
+
+[node name="Skeel" parent="castle" unique_id=1470183502 instance=ExtResource("16_10c2w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.394579, 0, 0)
+
+[node name="Glow" parent="castle" unique_id=1561190118 instance=ExtResource("17_pg2xm")]
+transform = Transform3D(-0.99999905, 0, -0.0013945972, 0, 1, 0, 0.0013945972, 0, -0.99999905, 0, 0, -11.407097)
 
 [node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=1231033144]
+
+[node name="Pause Menu" type="Control" parent="." unique_id=1177644050]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0

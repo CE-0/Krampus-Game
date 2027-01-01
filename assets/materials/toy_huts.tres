@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cxp6x4xx3rkdq"]
+
+[ext_resource type="Texture2D" uid="uid://bbpktxf8du6ay" path="res://assets/thatched_straw_64_albedo.png" id="1_8v0gr"]
+[ext_resource type="Texture2D" uid="uid://tfq683kitxy2" path="res://assets/thatched_straw_64_normal.png" id="2_0f7kj"]
+
+[resource]
+albedo_texture = ExtResource("1_8v0gr")
+normal_enabled = true
+normal_scale = 1.5
+normal_texture = ExtResource("2_0f7kj")
